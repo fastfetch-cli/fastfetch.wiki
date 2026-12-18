@@ -66,4 +66,4 @@ New to fastfetch? Start with [Configuration](Configuration) to set up a config f
 
 ## i(Pad)OS
 
-<img width="1620" height="2160" alt="image" src="https://github.com/user-attachments/assets/9362cd02-40b4-41b6-ab35-3a337af5233c" />
+<img width="480" alt="screenshot" src="https://github.com/user-attachments/assets/9362cd02-40b4-41b6-ab35-3a337af5233c" />
