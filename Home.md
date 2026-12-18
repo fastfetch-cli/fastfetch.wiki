@@ -63,3 +63,7 @@ New to fastfetch? Start with [Configuration](Configuration) to set up a config f
 ## GNU Hurd
 
 ![img](https://github.com/user-attachments/assets/6c339ad5-ee14-4d9c-9f82-1a7ece00b6e1)
+
+## i(Pad)OS
+
+<img width="1620" height="2160" alt="image" src="https://github.com/user-attachments/assets/9362cd02-40b4-41b6-ab35-3a337af5233c" />
